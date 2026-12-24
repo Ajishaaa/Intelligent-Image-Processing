@@ -1,0 +1,23 @@
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+dataset/
+.ipynb_checkpoints/
+.DS_Store
+
+# Ignore generated output images by default
+outputs/*.png
+outputs/*.jpg
+outputs/*.jpeg
+
+# Keep the five dashboard charts
+!outputs/resolution_distribution.png
+!outputs/brightness_distribution.png
+!outputs/contrast_distribution.png
+!outputs/rgb_analysis.png
+!outputs/file_size_distribution.png
+
+# Keep CSV reports
+!outputs/*.csv
