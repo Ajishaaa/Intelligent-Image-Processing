@@ -2,7 +2,7 @@
 streamlit
 pandas
 numpy
-opencv-contrib-python
+opencv-contrib-python-headless
 matplotlib
 Pillow
 scikit-image
